@@ -26,6 +26,18 @@ public type CreDashboardDetails record {|
     int createdTodayCount;
     # Cases resolved today
     int resolvedTodayCount;
+    # FDE onboarding cases that are open
+    int fdeOpenOnboardingCount;
+    # FDE onboarding cases that are in progress
+    int fdeInProgressOnboardingCount;
+    # FDE onboarding cases that are active
+    int fdeActiveOnboardingCount;
+    # FDE engagement cases that are open
+    int fdeOpenEngagementsCount;
+    # FDE engagement cases that are in progress
+    int fdeInProgressEngagementsCount;
+    # FDE engagement cases that are active
+    int fdeActiveEngagementsCount;
 |};
 
 # Wrapper for the ServiceNow CRE data API's {"result": ...} structure.
