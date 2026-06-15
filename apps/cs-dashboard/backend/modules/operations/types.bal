@@ -8,6 +8,24 @@ public type CreDashboardDetails record {|
     int slaViolationsCount;
     # Cases in progress
     int inProgressCount;
+    # Cases marked as escalations
+    int escalationCount;
+    # Cases awaiting information from the customer
+    int awaitingInfoCount;
+    # Cases waiting on WSO2
+    int waitingOnWso2Count;
+    # Cases waiting on the product team
+    int waitingOnProductCount;
+    # Cases currently being fixed
+    int beingFixedCount;
+    # Migration-related cases
+    int migrationCount;
+    # Cases open for more than thirty days
+    int thirtyPlusDaysCount;
+    # Cases created today
+    int createdTodayCount;
+    # Cases resolved today
+    int resolvedTodayCount;
 |};
 
 # Wrapper for the ServiceNow CRE data API's {"result": ...} structure.
