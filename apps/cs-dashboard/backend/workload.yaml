@@ -1,0 +1,11 @@
+apiVersion: openchoreo.dev/v1alpha1
+metadata:
+  name: backend
+endpoints:
+- name: api-v1-de2
+  displayName: Api V1
+  port: 8080
+  type: HTTP
+  basePath: /api/v1
+  visibility:
+  - external
